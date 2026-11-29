@@ -1,0 +1,12 @@
+(version 1)
+# USB-C GCT USB4105: pads GND A1/B12/A12/B1 a 0.194 mm del NPTH en el footprint del fabricante
+(rule "USB-C NPTH footprint"
+	(constraint hole_clearance (min 0.19mm))
+	(condition "A.memberOfFootprint('USBC_*') || B.memberOfFootprint('USBC_*')"))
+(rule "USB-C GND spokes"
+	(constraint min_resolved_spokes 1)
+	(condition "A.memberOfFootprint('USBC_*') || B.memberOfFootprint('USBC_*')"))
+# Pads GND que ya tienen su propia via/plano: 1 spoke es suficiente
+(rule "GND pads with own via"
+	(constraint min_resolved_spokes 1)
+	(condition "A.memberOfFootprint('C41') || A.memberOfFootprint('C46') || A.memberOfFootprint('U4') || A.memberOfFootprint('ODRIVE4') || A.memberOfFootprint('J1') || B.memberOfFootprint('J1') || B.memberOfFootprint('C41') || B.memberOfFootprint('C46') || B.memberOfFootprint('U4') || B.memberOfFootprint('ODRIVE4')"))

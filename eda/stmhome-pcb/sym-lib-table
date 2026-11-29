@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "BNO085")(type "KiCad")(uri "${KIPRJMOD}/libsCH340C/BNO085/BNO085.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32-S3-WROOM-1U-N8R8")(type "KiCad")(uri "${KIPRJMOD}/libsCH340C/ESP32-S3-WROOM-1U-N8R8/ESP32-S3-WROOM-1U-N8R8.kicad_sym")(options "")(descr ""))
+  (lib (name "PESD1CAN")(type "KiCad")(uri "${KIPRJMOD}/libsCH340C/CH340C/PESD1CAN.kicad_sym")(options "")(descr ""))
+)

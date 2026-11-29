@@ -1,7 +1,7 @@
 
 (footprint IC_BNO085 (layer F.Cu) (tedit 6ABD6642)
   (descr "")
-  (attr smd)
+  (attr smd allow_soldermask_bridges)
   (fp_text reference REF** (at 0.332 -2.6936 0) (layer F.SilkS)
     (effects (font (size 0.64 0.64) (thickness 0.15)))
   )
