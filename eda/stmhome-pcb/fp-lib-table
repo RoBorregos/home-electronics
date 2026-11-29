@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "mis_footprints")(type "KiCad")(uri "${KIPRJMOD}/libsCH340C/mis_footprints.pretty")(options "")(descr "Footprints del proyecto"))
+)

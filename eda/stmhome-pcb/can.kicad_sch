@@ -983,7 +983,7 @@
 					)
 				)
 			)
-			(property "Description" "Pinza de 50 V 3 A (8/20 µs) Diodo TVS IPP Montaje superficial SOT-323"
+			(property "Description" "50 V clamp, 3 A Ipp (8/20 µs) TVS diode, surface mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2042,7 +2042,7 @@
 		)
 		(uuid "5c632e4d-f824-47ab-8eaa-e4841a90941f")
 	)
-	(text "	Conectores ODrive\n"
+	(text "ODRIVE CONNECTORS\n"
 		(exclude_from_sim no)
 		(at 46.228 40.132 0)
 		(effects
@@ -2052,7 +2052,7 @@
 		)
 		(uuid "7a1fc859-0b19-4827-85b5-0b6d3bf29f48")
 	)
-	(text "Transceptor CAN\n"
+	(text "CAN TRANSCEIVER\n"
 		(exclude_from_sim no)
 		(at 168.402 27.432 0)
 		(effects
@@ -2908,7 +2908,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18494017-8980-4e85-9538-15d346be05aa")
-		(property "Reference" "ODRIVE1_CONN1"
+		(property "Reference" "ODRIVE1"
 			(at 35.56 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,6 +2963,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C189895"
+			(at 33.02 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
+			(at 33.02 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "fb3689a3-7dd3-48b4-b2a9-0e6b2e48edd4")
 		)
@@ -2978,7 +3000,7 @@
 		(instances
 			(project "stmhome"
 				(path "/1dbdd0ea-14ee-4d13-86fa-7a9ee4648221/2e1ed277-fdd0-4709-bae2-ec76e10c7511"
-					(reference "ODRIVE1_CONN1")
+					(reference "ODRIVE1")
 					(unit 1)
 				)
 			)
@@ -3152,7 +3174,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c2da05f-f93e-43a2-bcaf-2bdcdd8b4a37")
-		(property "Reference" "ODRIVE2_CONN1"
+		(property "Reference" "ODRIVE2"
 			(at 35.56 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,6 +3229,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C189895"
+			(at 33.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
+			(at 33.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "aaf43ada-8596-454b-8f97-ef94b91facc3")
 		)
@@ -3222,7 +3266,7 @@
 		(instances
 			(project "stmhome"
 				(path "/1dbdd0ea-14ee-4d13-86fa-7a9ee4648221/2e1ed277-fdd0-4709-bae2-ec76e10c7511"
-					(reference "ODRIVE2_CONN1")
+					(reference "ODRIVE2")
 					(unit 1)
 				)
 			)
@@ -3372,6 +3416,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C50131"
+			(at 124.46 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B472KBANNNC"
+			(at 124.46 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "422dec6d-910c-46f1-a504-2a5e3af71006")
 		)
@@ -3443,6 +3509,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
 			(at 152.4 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3536,6 +3624,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C38695"
+			(at 171.45 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TJA1051T/3,118"
+			(at 171.45 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d01d9342-85a4-4482-88a0-49b7d2ac03a4")
 		)
@@ -3581,7 +3691,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f4cfc26-8204-42e4-bd77-c4eff5393546")
-		(property "Reference" "ODRIVE3_CONN1"
+		(property "Reference" "ODRIVE3"
 			(at 76.2 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3636,6 +3746,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C189895"
+			(at 73.66 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
+			(at 73.66 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "1d76d2a8-19a0-45a9-b7d1-e1300c57eef5")
 		)
@@ -3651,7 +3783,7 @@
 		(instances
 			(project "stmhome"
 				(path "/1dbdd0ea-14ee-4d13-86fa-7a9ee4648221/2e1ed277-fdd0-4709-bae2-ec76e10c7511"
-					(reference "ODRIVE3_CONN1")
+					(reference "ODRIVE3")
 					(unit 1)
 				)
 			)
@@ -3679,7 +3811,7 @@
 				)
 			)
 		)
-		(property "Value" "60"
+		(property "Value" "62"
 			(at 116.84 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3712,6 +3844,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 116.84 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17784"
+			(at 116.84 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F620JT5E"
 			(at 116.84 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3916,7 +4070,7 @@
 				)
 			)
 		)
-		(property "Value" "60"
+		(property "Value" "62"
 			(at 116.84 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,6 +4103,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 116.84 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17784"
+			(at 116.84 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F620JT5E"
 			(at 116.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4031,6 +4207,28 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
+			(at 171.45 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1017"
+			(at 171.45 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GZ2012D601TF"
 			(at 171.45 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4147,7 +4345,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3c143a0-7620-4af1-95b7-7e330b65626e")
-		(property "Reference" "ODRIVE4_CONN1"
+		(property "Reference" "ODRIVE4"
 			(at 76.2 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4202,6 +4400,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C189895"
+			(at 73.66 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-GHS-TB(LF)(SN)"
+			(at 73.66 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "bb3ce2a9-4ca1-41ea-8523-e01d4e9a0cb2")
 		)
@@ -4217,7 +4437,7 @@
 		(instances
 			(project "stmhome"
 				(path "/1dbdd0ea-14ee-4d13-86fa-7a9ee4648221/2e1ed277-fdd0-4709-bae2-ec76e10c7511"
-					(reference "ODRIVE4_CONN1")
+					(reference "ODRIVE4")
 					(unit 1)
 				)
 			)
@@ -4278,7 +4498,7 @@
 				)
 			)
 		)
-		(property "Description" "Pinza de 50 V 3 A (8/20 µs) Diodo TVS IPP Montaje superficial SOT-323"
+		(property "Description" "50 V clamp, 3 A Ipp (8/20 µs) TVS diode, surface mount"
 			(at 49.53 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4384,6 +4604,28 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "LCSC" "C15771"
+			(at 49.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD1CAN,215"
+			(at 49.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4616,6 +4858,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 161.29 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 161.29 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
 			(at 161.29 58.42 0)
 			(hide yes)
 			(show_name no)
